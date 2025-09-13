@@ -1,0 +1,23 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36327.8 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{D2ABAB84-BF74-430A-B69E-9DC6D40DDA17}") = "Analisis", "Analisis\Analisis.dwproj", "{EA2AC5A9-4E85-74BE-C551-8DE7FC0CBB2D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Development|Default = Development|Default
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{EA2AC5A9-4E85-74BE-C551-8DE7FC0CBB2D}.Development|Default.ActiveCfg = Development
+		{EA2AC5A9-4E85-74BE-C551-8DE7FC0CBB2D}.Development|Default.Build.0 = Development
+		{EA2AC5A9-4E85-74BE-C551-8DE7FC0CBB2D}.Development|Default.Deploy.0 = Development
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {C3CAEE83-2C5C-498C-AF11-AFB7D1B3E739}
+	EndGlobalSection
+EndGlobal

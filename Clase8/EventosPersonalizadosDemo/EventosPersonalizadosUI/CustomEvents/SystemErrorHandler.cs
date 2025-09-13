@@ -1,0 +1,23 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace EventosPersonalizadosUI.CustomEvents
+{
+    public class SystemErrorHandler
+    {
+        public event EventHandler<string> systemErrorEventNotification;
+
+        protected virtual void OnSystemErrorEventNotification(string message)
+        {
+            systemErrorEventNotification?.Invoke(this, message);
+        }
+
+        public void SendSystemErrorNotification(string message)
+        {
+            OnSystemErrorEventNotification(message);
+        }
+    }
+}

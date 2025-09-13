@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.10.35027.167
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "practica3UI", "practica3UI\practica3UI.csproj", "{B1C74F60-D091-4EAF-A6CF-B3EE519E033B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "StudentSystemData", "StudentSystemData\StudentSystemData.csproj", "{23386612-4E1A-4513-B5D5-6C6B90235F5E}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B1C74F60-D091-4EAF-A6CF-B3EE519E033B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B1C74F60-D091-4EAF-A6CF-B3EE519E033B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B1C74F60-D091-4EAF-A6CF-B3EE519E033B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B1C74F60-D091-4EAF-A6CF-B3EE519E033B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{23386612-4E1A-4513-B5D5-6C6B90235F5E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{23386612-4E1A-4513-B5D5-6C6B90235F5E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{23386612-4E1A-4513-B5D5-6C6B90235F5E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{23386612-4E1A-4513-B5D5-6C6B90235F5E}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {82B595D0-CEF6-45BF-8795-284D6A77AC07}
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.10.35027.167
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "LibraryManagementSystemUI", "LibraryManagementSystemUI\LibraryManagementSystemUI.csproj", "{16918C45-7A30-41A0-AF51-B9FD32742C93}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LibraryManagementSystemData", "LibraryManagementSystemData\LibraryManagementSystemData.csproj", "{3F4BBFCF-4C39-4903-9763-2485F3FC238C}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{16918C45-7A30-41A0-AF51-B9FD32742C93}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{16918C45-7A30-41A0-AF51-B9FD32742C93}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{16918C45-7A30-41A0-AF51-B9FD32742C93}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{16918C45-7A30-41A0-AF51-B9FD32742C93}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3F4BBFCF-4C39-4903-9763-2485F3FC238C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3F4BBFCF-4C39-4903-9763-2485F3FC238C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3F4BBFCF-4C39-4903-9763-2485F3FC238C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3F4BBFCF-4C39-4903-9763-2485F3FC238C}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {F7D723BE-6587-442A-A663-44BD0CA79958}
+	EndGlobalSection
+EndGlobal
